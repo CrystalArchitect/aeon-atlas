@@ -78,11 +78,11 @@
   "fork-cohort": {
     "last_dispatch": "2026-10-25T20:46:12Z",
     "last_status": "failed",
-    "last_failed": "2026-12-06T03:33:04Z",
-    "total_runs": 17,
+    "last_failed": "2026-12-06T12:29:04Z",
+    "total_runs": 18,
     "total_successes": 0,
-    "total_failures": 17,
-    "consecutive_failures": 17,
+    "total_failures": 18,
+    "consecutive_failures": 18,
     "success_rate": 0,
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
