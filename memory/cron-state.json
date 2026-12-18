@@ -158,14 +158,14 @@
   },
   "api-health-probe": {
     "last_dispatch": "2026-12-18T07:07:15Z",
-    "last_status": "dispatched",
+    "last_status": "failed",
     "last_success": "2026-11-12T11:51:38Z",
-    "total_runs": 69,
+    "total_runs": 70,
     "total_successes": 4,
-    "total_failures": 65,
-    "consecutive_failures": 65,
+    "total_failures": 66,
+    "consecutive_failures": 66,
     "success_rate": 0.06,
-    "last_failed": "2026-12-18T01:36:05Z",
+    "last_failed": "2026-12-18T07:08:19Z",
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "ecosystem-pulse": {
