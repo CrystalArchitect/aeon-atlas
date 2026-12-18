@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2026-11-29T12:53:14Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-18T01:36:35Z",
     "total_runs": 451,
     "total_successes": 334,
@@ -44,8 +44,8 @@
     "success_rate": 1
   },
   "skill-health": {
-    "last_dispatch": "2026-11-28T23:46:19Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-14T19:26:44Z",
     "total_runs": 63,
     "total_successes": 11,
@@ -76,8 +76,8 @@
     "success_rate": 1
   },
   "fork-cohort": {
-    "last_dispatch": "2026-10-25T20:46:12Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-18T01:36:02Z",
     "total_runs": 50,
     "total_successes": 0,
@@ -87,8 +87,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "fork-release-tracker": {
-    "last_dispatch": "2026-10-25T20:46:12Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-10-25T20:51:43Z",
     "total_runs": 47,
     "total_successes": 1,
@@ -99,8 +99,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "contributor-spotlight": {
-    "last_dispatch": "2026-11-23T01:31:43Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T21:15:32Z",
     "total_runs": 52,
     "total_successes": 2,
@@ -111,8 +111,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "fork-first-run-alert": {
-    "last_dispatch": "2026-11-24T05:29:38Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T21:17:35Z",
     "total_runs": 73,
     "total_successes": 10,
@@ -123,8 +123,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "skill-update-check": {
-    "last_dispatch": "2026-10-25T20:46:12Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-10-25T20:47:21Z",
     "total_runs": 52,
     "total_successes": 1,
@@ -157,8 +157,8 @@
     "success_rate": 1
   },
   "api-health-probe": {
-    "last_dispatch": "2026-11-29T12:53:14Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-12T11:51:38Z",
     "total_runs": 69,
     "total_successes": 4,
@@ -169,8 +169,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "ecosystem-pulse": {
-    "last_dispatch": "2026-10-26T11:15:16Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-10-26T11:23:16Z",
     "total_runs": 49,
     "total_successes": 1,
@@ -181,8 +181,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "operator-scorecard": {
-    "last_dispatch": "2026-10-26T11:15:16Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-10-26T11:19:29Z",
     "total_runs": 36,
     "total_successes": 1,
@@ -193,8 +193,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "fork-health-score": {
-    "last_dispatch": "2026-10-26T11:15:16Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-10-26T11:30:28Z",
     "total_runs": 30,
     "total_successes": 1,
@@ -205,8 +205,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "fleet-scorecard": {
-    "last_dispatch": "2026-11-23T01:31:43Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-14T14:31:14Z",
     "total_runs": 23,
     "total_successes": 7,
@@ -217,8 +217,8 @@
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
   },
   "skill-freshness": {
-    "last_dispatch": "2026-11-29T12:53:14Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T07:07:15Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T09:55:44Z",
     "total_runs": 98,
     "total_successes": 9,
@@ -283,13 +283,14 @@
     "success_rate": 1
   },
   "follow-up-patrol": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-18T01:36:19Z",
     "total_runs": 25,
     "total_successes": 0,
     "total_failures": 25,
     "consecutive_failures": 25,
     "success_rate": 0,
-    "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\""
+    "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"",
+    "last_dispatch": "2026-12-18T07:07:15Z"
   }
 }
