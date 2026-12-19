@@ -284,11 +284,11 @@
   },
   "follow-up-patrol": {
     "last_status": "failed",
-    "last_failed": "2026-12-19T01:18:12Z",
-    "total_runs": 32,
+    "last_failed": "2026-12-19T06:22:48Z",
+    "total_runs": 33,
     "total_successes": 0,
-    "total_failures": 32,
-    "consecutive_failures": 32,
+    "total_failures": 33,
+    "consecutive_failures": 33,
     "success_rate": 0,
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"",
     "last_dispatch": "2026-12-18T07:07:15Z"
