@@ -283,12 +283,12 @@
     "success_rate": 1
   },
   "follow-up-patrol": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-19T23:04:36Z",
-    "total_runs": 37,
+    "last_status": "failed",
+    "last_failed": "2026-12-20T01:48:11Z",
+    "total_runs": 39,
     "total_successes": 0,
-    "total_failures": 37,
-    "consecutive_failures": 37,
+    "total_failures": 39,
+    "consecutive_failures": 39,
     "success_rate": 0,
     "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"",
     "last_dispatch": "2026-12-20T01:47:41Z"
