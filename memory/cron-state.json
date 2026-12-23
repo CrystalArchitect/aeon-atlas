@@ -2,13 +2,13 @@
   "heartbeat": {
     "last_dispatch": "2026-12-20T07:08:03Z",
     "last_status": "failed",
-    "last_failed": "2026-12-23T14:39:51Z",
-    "total_runs": 486,
+    "last_failed": "2026-12-23T20:10:51Z",
+    "total_runs": 487,
     "total_successes": 334,
-    "total_failures": 152,
-    "consecutive_failures": 123,
+    "total_failures": 153,
+    "consecutive_failures": 124,
     "success_rate": 0.69,
-    "last_error": "spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"",
+    "last_error": "\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,",
     "last_success": "2026-11-15T21:17:27Z"
   },
   "atlas-layers": {
